@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sangarsha Dhakal | Documentation Officer – Univa Education Consultancy</title>
+    <meta name="description" content="Expert student visa documentation for South Korea and Malta by Sangarsha Dhakal, Documentation Officer at Univa Education Consultancy, Kathmandu, Nepal.">
+    
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#1E3A8A',
+                            900: '#0F172A',
+                            950: '#080D1A',
+                        },
+                        gold: {
+                            500: '#D97706',
+                            600: '#B45309',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom subtle styles for scrollbar & animations -->
+    <style>
+        body {
+            background-color: #F8FAFC;
+            color: #0F172A;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-pattern {
+            background-color: #0F172A;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
+        /* Smooth custom checkbox styling */
+        .doc-checkbox:checked + div {
+            background-color: #F0FDFA;
+            border-color: #0D9488;
+        }
+        .doc-checkbox:checked + div .check-text {
+            text-decoration: line-through;
+            color: #64748B;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-teal-600 selection:text-white">
+
+    <!-- 1. HEADER / STICKY NAVIGATION -->
+    <header class="glass-nav sticky top-0 z-50 border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Brand Mark -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-navy-900 text-white flex items-center justify-center font-display font-bold text-lg shadow-sm group-hover:bg-navy-800 transition-colors">
+                        SD
+                    </div>
+                    <div class="leading-tight">
+                        <div class="font-display font-bold text-navy-900 text-sm sm:text-base tracking-tight">Sangarsha Dhakal</div>
+                        <div class="text-xs font-medium text-teal-700">Univa Education Consultancy</div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+                    <a href="#about" class="hover:text-navy-900 transition-colors">About</a>
+                    <a href="#destinations" class="hover:text-navy-900 transition-colors">Destinations</a>
+                    <a href="#process" class="hover:text-navy-900 transition-colors">Process</a>
+                    <a href="#checklist" class="hover:text-navy-900 transition-colors">Checklist Tool</a>
+                    <a href="#contact" class="px-5 py-2.5 rounded-xl bg-navy-900 text-white font-semibold hover:bg-navy-800 transition-all shadow-sm hover:shadow">
+                        Book Consultation
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Toggle -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 px-4 py-4 space-y-3 shadow-lg">
+            <a href="#about" class="mobile-link block py-2 text-sm font-medium text-slate-700 hover:text-navy-900">About</a>
+            <a href="#destinations" class="mobile-link block py-2 text-sm font-medium text-slate-700 hover:text-navy-900">Destinations</a>
+            <a href="#process" class="mobile-link block py-2 text-sm font-medium text-slate-700 hover:text-navy-900">Process</a>
+            <a href="#checklist" class="mobile-link block py-2 text-sm font-medium text-slate-700 hover:text-navy-900">Checklist Tool</a>
+            <a href="#contact" class="mobile-link block text-center w-full py-2.5 rounded-xl bg-navy-900 text-white text-sm font-semibold">Book Consultation</a>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section class="hero-pattern text-white relative overflow-hidden">
+        <!-- Subtle ambient glow -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-teal-500/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                <!-- Left Content -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-teal-300 text-xs sm:text-sm font-medium backdrop-blur-sm">
+                        <span class="w-2 h-2 rounded-full bg-teal-400"></span>
+                        Student Visa Documentation Specialist &bull; Kathmandu, Nepal
+                    </div>
+
+                    <h1 class="font-display text-3xl sm:text-5xl lg:text-[3.4rem] font-extrabold leading-[1.12] tracking-tight">
+                        Precision Student Visa Documentation for <span class="text-teal-400">South Korea</span> &amp; <span class="text-amber-400">Malta</span>
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        Hello, I’m <strong class="text-white font-semibold">Sangarsha Dhakal</strong>, Documentation Officer at <strong class="text-white font-semibold">Univa Education Consultancy</strong>. I help aspiring students prepare accurate, embassy-compliant academic, financial, and visa files with confidence.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#contact" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-teal-500 hover:bg-teal-400 text-navy-950 font-bold text-sm sm:text-base transition-all shadow-lg shadow-teal-500/20">
+                            Start Your Documentation
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+                        </a>
+                        <a href="#destinations" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-sm sm:text-base transition-all">
+                            Explore Destinations
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Visual Card (Key Stats) -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-8 shadow-2xl space-y-6">
+                        <div class="flex items-center gap-4 border-b border-white/10 pb-5">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-teal-400 to-navy-800 flex items-center justify-center text-white font-display font-extrabold text-xl shadow-inner">
+                                SD
+                            </div>
+                            <div>
+                                <h2 class="font-display font-bold text-lg text-white">Sangarsha Dhakal</h2>
+                                <p class="text-sm text-teal-300">Documentation Officer</p>
+                                <p class="text-xs text-slate-300 mt-0.5">Univa Education Consultancy</p>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 gap-4">
+                            <div class="bg-navy-950/50 border border-white/10 rounded-xl p-4 flex items-center justify-between">
+                                <div>
+                                    <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">File Accuracy Focus</div>
+                                    <div class="font-display text-lg font-bold text-white mt-0.5">High Visa Success Rate</div>
+                                </div>
+                                <div class="w-10 h-10 rounded-lg bg-teal-500/20 text-teal-300 flex items-center justify-center">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                </div>
+                            </div>
+
+                            <div class="bg-navy-950/50 border border-white/10 rounded-xl p-4 flex items-center justify-between">
+                                <div>
+                                    <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Core Markets</div>
+                                    <div class="font-display text-lg font-bold text-white mt-0.5">2 Specialized Destinations</div>
+                                </div>
+                                <div class="flex -space-x-1 text-xl">
+                                    <span title="South Korea">🇰🇷</span>
+                                    <span title="Malta">🇲🇹</span>
+                                </div>
+                            </div>
+
+                            <div class="bg-navy-950/50 border border-white/10 rounded-xl p-4 flex items-center justify-between">
+                                <div>
+                                    <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Workflow</div>
+                                    <div class="font-display text-lg font-bold text-white mt-0.5">Dedicated End-to-End Review</div>
+                                </div>
+                                <div class="w-10 h-10 rounded-lg bg-amber-500/20 text-amber-300 flex items-center justify-center">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ABOUT SECTION -->
+    <section id="about" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5">
+                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 space-y-6">
+                        <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-navy-800">
+                            <span class="w-6 h-0.5 bg-teal-600"></span>
+                            Core Documentation Standards
+                        </div>
+                        <div class="space-y-4">
+                            <div class="flex gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-navy-900 text-white flex items-center justify-center shrink-0">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-display font-bold text-navy-900">Embassy Compliance First</h3>
+                                    <p class="text-sm text-slate-600 mt-1">Strict alignment with current Korean and Maltese student visa guidelines and verification protocols.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-display font-bold text-navy-900">Financial &amp; Academic Audit</h3>
+                                    <p class="text-sm text-slate-600 mt-1">Thorough cross-checking of bank statements, tax clearances, sponsorship letters, and academic transcripts.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center shrink-0">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-display font-bold text-navy-900">Personalized Student Guidance</h3>
+                                    <p class="text-sm text-slate-600 mt-1">One-on-one clarity on SOPs, study plans, and gap explanations tailored to your unique profile.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 space-y-5">
+                    <span class="text-xs font-bold uppercase tracking-widest text-teal-700">About the Documentation Officer</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight">
+                        Turning Complex Visa Requirements into Clear, Submission-Ready Files
+                    </h2>
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                        In international education, a strong academic profile alone is not enough—even a minor discrepancy in financial proofs, translations, or study plans can cause delays or refusals.
+                    </p>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        As Documentation Officer at <strong class="text-navy-900">Univa Education Consultancy</strong> in Kathmandu, <strong class="text-navy-900">Sangarsha Dhakal</strong> specializes exclusively in the documentation pathways for <strong class="text-navy-900">South Korea</strong> and <strong class="text-navy-900">Malta</strong>. Every student file undergoes a structured, multi-point verification process to ensure clarity, consistency, and complete readiness before reaching the university or embassy.
+                    </p>
+                    <div class="pt-3 flex flex-wrap gap-3">
+                        <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy-900 text-xs font-semibold">D-2 / D-4 Visa Files</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy-900 text-xs font-semibold">Malta National D-Visa</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy-900 text-xs font-semibold">SOP &amp; Study Plan Review</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-slate-100 text-navy-900 text-xs font-semibold">Sponsorship Verification</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. DESTINATION SPECIALIZATIONS -->
+    <section id="destinations" class="py-16 sm:py-24 bg-slate-50 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Destination Specializations</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight">
+                    Focused Expertise for Two High-Demand Study Destinations
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Compare the specialized documentation services provided for South Korea and Malta student applications.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- South Korea Card -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-7 sm:p-9 shadow-sm hover:shadow-xl hover:border-navy-800/30 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-4 mb-6">
+                            <div class="flex items-center gap-3">
+                                <span class="text-4xl" role="img" aria-label="South Korea Flag">🇰🇷</span>
+                                <div>
+                                    <h3 class="font-display text-2xl font-bold text-navy-900">South Korea</h3>
+                                    <p class="text-xs font-semibold text-navy-800 uppercase tracking-wider">D-2 &amp; D-4 Visa Documentation</p>
+                                </div>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-blue-50 text-navy-800 text-xs font-bold border border-blue-200">Asia</span>
+                        </div>
+
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            End-to-end preparation for Korean language courses, undergraduate/postgraduate degrees, and scholarship applicants aiming for Korean universities.
+                        </p>
+
+                        <ul class="space-y-3.5 text-sm text-slate-700">
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-teal-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span><strong>D-2 / D-4 Visa Documentation:</strong> Complete checklist assembly matching current Korean Embassy rules.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-teal-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span><strong>SOP &amp; Study Plan Review:</strong> Structuring clear academic progression, career goals, and Korean language plans.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-teal-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span><strong>Bank Balance &amp; Sponsorship Verification:</strong> Checking required deposit duration, income source, and tax proofs.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-teal-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span><strong>University Application Files:</strong> Preparation for GKS, language programs, and degree admissions including notarization guidance.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-teal-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span><strong>Embassy Submission Readiness:</strong> Final chronological file binding and document consistency audit.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-slate-100">
+                        <a href="#checklist" onclick="switchChecklistTab('korea')" class="inline-flex items-center gap-2 text-sm font-bold text-navy-800 hover:text-teal-700 transition-colors">
+                            Open South Korea Document Checklist
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Malta Card -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-7 sm:p-9 shadow-sm hover:shadow-xl hover:border-amber-600/30 transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-4 mb-6">
+                            <div class="flex items-center gap-3">
+                                <span class="text-4xl" role="img" aria-label="Malta Flag">🇲🇹</span>
+                                <div>
+                                    <h3 class="font-display text-2xl font-bold text-navy-900">Malta</h3>
+                                    <p class="text-xs font-semibold text-amber-700 uppercase tracking-wider">Schengen / National D-Visa</p>
+                                </div>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-xs font-bold border border-amber-200">Europe / Schengen</span>
+                        </div>
+
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                            Detailed European student visa documentation focused on compliance with Identità / Malta visa requirements and VFS appointment standards.
+                        </p>
+
+                        <ul class="space-y-3.5 text-sm text-slate-700">
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-amber-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span><strong>National Student Visa (D-Visa) Preparation:</strong> Structured assembly of application forms, offer letters, and acceptance documents.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-amber-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span><strong>Tuition &amp; Accommodation Proof:</strong> Verification of fee payment receipts, rental agreements, or host declarations.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-amber-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span><strong>Travel Insurance &amp; Financial Statements:</strong> Reviewing Schengen-compliant insurance coverage and bank maintenance funds.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-amber-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span><strong>Cover Letter Drafting:</strong> Compelling, factual cover letters outlining course relevance, funding, and ties.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-amber-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <span><strong>VFS / Embassy Appointment Checklist:</strong> Complete pre-submission audit so nothing is missing on appointment day.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-slate-100">
+                        <a href="#checklist" onclick="switchChecklistTab('malta')" class="inline-flex items-center gap-2 text-sm font-bold text-amber-700 hover:text-amber-600 transition-colors">
+                            Open Malta Document Checklist
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. DOCUMENTATION PROCESS (4-STEP TIMELINE) -->
+    <section id="process" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Step-by-Step Workflow</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight">
+                    A Transparent 4-Step Documentation Process
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base">
+                    Every application follows a disciplined review sequence designed to eliminate errors before submission.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+                <!-- Step 1 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 relative hover:border-teal-600/40 transition-colors">
+                    <div class="w-11 h-11 rounded-xl bg-navy-900 text-white font-display font-bold flex items-center justify-center text-lg mb-5">01</div>
+                    <h3 class="font-display font-bold text-navy-900 text-lg mb-2">Profile &amp; Eligibility Assessment</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Evaluation of academic history, study gaps, language scores, and financial capacity against South Korea or Malta criteria.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 relative hover:border-teal-600/40 transition-colors">
+                    <div class="w-11 h-11 rounded-xl bg-navy-800 text-white font-display font-bold flex items-center justify-center text-lg mb-5">02</div>
+                    <h3 class="font-display font-bold text-navy-900 text-lg mb-2">Document Collection &amp; Verification</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Gathering and checking academic transcripts, passports, tax clearances, and relationship proofs for accuracy and notarization.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 relative hover:border-teal-600/40 transition-colors">
+                    <div class="w-11 h-11 rounded-xl bg-teal-600 text-white font-display font-bold flex items-center justify-center text-lg mb-5">03</div>
+                    <h3 class="font-display font-bold text-navy-900 text-lg mb-2">SOP, Financial &amp; File Assembly</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Refining your SOP/study plan, drafting sponsorship and cover letters, and compiling bank statements into embassy-ready order.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 relative hover:border-teal-600/40 transition-colors">
+                    <div class="w-11 h-11 rounded-xl bg-amber-500 text-white font-display font-bold flex items-center justify-center text-lg mb-5">04</div>
+                    <h3 class="font-display font-bold text-navy-900 text-lg mb-2">Final Audit &amp; Visa Submission</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Line-by-line pre-submission audit, appointment checklist briefing, and confident handover for embassy or VFS filing.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. INTERACTIVE DOCUMENT CHECKLIST TOOL -->
+    <section id="checklist" class="py-16 sm:py-24 bg-slate-900 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-teal-400">Interactive Readiness Tool</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight">
+                    Student Visa Document Checklist
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base">
+                    Select your target destination and check off the documents you already have ready to track your application readiness.
+                </p>
+            </div>
+
+            <div class="bg-white text-navy-900 rounded-2xl shadow-2xl overflow-hidden border border-slate-200">
+                <!-- Tab Switcher -->
+                <div class="grid grid-cols-2 border-b border-slate-200 bg-slate-50">
+                    <button id="tab-korea" onclick="switchChecklistTab('korea')" class="py-4 px-4 font-display font-bold text-sm sm:text-base flex items-center justify-center gap-2 border-b-2 border-navy-900 bg-white text-navy-900 transition-all">
+                        <span>🇰🇷</span> South Korea (D-2 / D-4)
+                    </button>
+                    <button id="tab-malta" onclick="switchChecklistTab('malta')" class="py-4 px-4 font-display font-bold text-sm sm:text-base flex items-center justify-center gap-2 border-b-2 border-transparent text-slate-500 hover:text-navy-900 transition-all">
+                        <span>🇲🇹</span> Malta (National D-Visa)
+                    </button>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="px-6 sm:px-8 pt-6 pb-4 bg-white border-b border-slate-100">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs sm:text-sm font-bold text-navy-900">Your Readiness Score</span>
+                        <span id="readiness-percent" class="text-sm font-extrabold text-teal-700">0%</span>
+                    </div>
+                    <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+                        <div id="readiness-bar" class="h-full bg-gradient-to-r from-navy-800 to-teal-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+                    </div>
+                    <div class="flex items-center justify-between mt-2">
+                        <span id="readiness-status" class="text-xs text-slate-500">Start checking off documents below.</span>
+                        <button onclick="resetCurrentChecklist()" class="text-xs font-semibold text-slate-500 hover:text-navy-900 underline">Reset</button>
+                    </div>
+                </div>
+
+                <!-- Checklist Container -->
+                <div class="p-6 sm:p-8 space-y-3" id="checklist-items">
+                    <!-- Populated dynamically via JS -->
+                </div>
+
+                <div class="px-6 sm:px-8 py-4 bg-slate-50 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+                    <p class="text-xs text-slate-500 text-center sm:text-left">
+                        Note: Exact requirements may vary by university and embassy updates.
+                    </p>
+                    <a href="#contact" class="px-4 py-2 rounded-lg bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold transition-colors whitespace-nowrap">
+                        Get Full File Review
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CONTACT / CONSULTATION REQUEST SECTION -->
+    <section id="contact" class="py-16 sm:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12">
+                <!-- Left Info Panel -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-teal-700">Book a Consultation</span>
+                        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900 tracking-tight mt-2">
+                            Ready to Review Your Documentation?
+                        </h2>
+                        <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+                            Submit your details to request a one-on-one documentation consultation at Univa Education Consultancy.
+                        </p>
+                    </div>
+
+                    <div class="bg-white border border-slate-200 rounded-2xl p-6 space-y-5 shadow-sm">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-navy-900/5 text-navy-900 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Organization</div>
+                                <div class="font-semibold text-navy-900 text-sm sm:text-base">Univa Education Consultancy</div>
+                                <div class="text-xs text-slate-500 mt-0.5">Documentation Department</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Office Location</div>
+                                <div class="font-semibold text-navy-900 text-sm sm:text-base">Kathmandu, Nepal</div>
+                                <div class="text-xs text-slate-500 mt-0.5">Add exact street / building address here</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Direct Contact</div>
+                                <div class="font-semibold text-navy-900 text-sm sm:text-base">info@univaeducation.example</div>
+                                <div class="text-xs text-slate-500 mt-0.5">+977-98XXXXXXXX (Mon–Fri, 9:30 AM – 5:30 PM)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Inquiry Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-9 shadow-sm">
+                        <form id="consultation-form" class="space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="full-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                                    <input type="text" id="full-name" required placeholder="e.g., Aashish Sharma" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500 transition-all">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Email Address *</label>
+                                    <input type="email" id="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500 transition-all">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Phone Number *</label>
+                                    <input type="tel" id="phone" required placeholder="+977 98XXXXXXXX" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500 transition-all">
+                                </div>
+                                <div>
+                                    <label for="destination" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Preferred Destination *</label>
+                                    <select id="destination" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500 transition-all">
+                                        <option value="" disabled selected>Select destination</option>
+                                        <option value="South Korea">South Korea (D-2 / D-4)</option>
+                                        <option value="Malta">Malta (National D-Visa)</option>
+                                        <option value="Both">Both South Korea &amp; Malta</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="study-level" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Intended Study Level *</label>
+                                <select id="study-level" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500 transition-all">
+                                    <option value="" disabled selected>Select study level</option>
+                                    <option value="Language Program">Language Program (D-4 / Foundation)</option>
+                                    <option value="Undergraduate">Undergraduate / Bachelor's</option>
+                                    <option value="Postgraduate">Postgraduate / Master's</option>
+                                    <option value="Diploma">Diploma / Vocational</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Message / Questions</label>
+                                <textarea id="message" rows="4" placeholder="Briefly share your academic background, target intake, or any documentation questions..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-500 transition-all"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm sm:text-base transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2">
+                                Request Consultation
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                            </button>
+                        </form>
+
+                        <!-- Confirmation Box (Hidden by default) -->
+                        <div id="form-success" class="hidden mt-6 p-5 rounded-xl bg-teal-50 border border-teal-200 text-teal-900">
+                            <div class="flex items-start gap-3">
+                                <svg class="w-6 h-6 text-teal-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                <div>
+                                    <h4 class="font-display font-bold text-base">Consultation Request Received!</h4>
+                                    <p id="form-success-text" class="text-sm mt-1 text-teal-800">
+                                        Thank you. Sangarsha Dhakal's desk at Univa Education Consultancy will review your inquiry and follow up shortly.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer class="bg-navy-950 text-slate-400 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid md:grid-cols-3 gap-8 items-start pb-8 border-b border-white/10">
+                <div class="space-y-2">
+                    <div class="font-display font-bold text-white text-lg">Sangarsha Dhakal</div>
+                    <div class="text-sm text-teal-400 font-medium">Documentation Officer &bull; Univa Education Consultancy</div>
+                    <div class="text-xs text-slate-500">Kathmandu, Nepal</div>
+                </div>
+
+                <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm">
+                    <a href="#about" class="hover:text-white transition-colors">About</a>
+                    <a href="#destinations" class="hover:text-white transition-colors">Destinations</a>
+                    <a href="#process" class="hover:text-white transition-colors">Process</a>
+                    <a href="#checklist" class="hover:text-white transition-colors">Checklist</a>
+                    <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+                </div>
+
+                <div class="text-xs leading-relaxed text-slate-500 md:text-right">
+                    <strong class="text-slate-400">Disclaimer:</strong> Documentation guidance supports accurate file preparation, but final visa approval decisions rest solely with the Embassy of the Republic of Korea, the High Commission/Embassy of Malta, and relevant immigration authorities.
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+                <div>&copy; <span id="current-year"></span> Sangarsha Dhakal &amp; Univa Education Consultancy. All rights reserved.</div>
+                <div>Specializing in South Korea 🇰🇷 &amp; Malta 🇲🇹</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT: Mobile Menu, Interactive Checklist Tool, Consultation Form -->
+    <script>
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Interactive Document Checklist Data
+        const checklistData = {
+            korea: [
+                { id: 'kr-1', label: 'Valid Passport (minimum 12+ months validity)', note: 'Clear scan of bio page + previous visa stamps if any' },
+                { id: 'kr-2', label: 'Academic Transcripts & Certificates (SEE/+2/Bachelor’s)', note: 'Apostilled / notarized copies as required by university' },
+                { id: 'kr-3', label: 'Language Proficiency (IELTS / TOPIK / MOI)', note: 'Score card aligned with target D-2 or D-4 program' },
+                { id: 'kr-4', label: 'SOP / Study Plan & Personal Statement', note: 'Clear academic goal, course choice & career plan' },
+                { id: 'kr-5', label: 'Bank Balance Certificate & 6-Month Statement', note: 'Meeting Korean Embassy minimum deposit threshold' },
+                { id: 'kr-6', label: 'Sponsorship Letter, Income & Tax Clearance', note: 'With verified relationship certificate (Ward Office)' },
+                { id: 'kr-7', label: 'TB Test Certificate & Passport Photos', note: 'From embassy-designated hospital & white background' }
+            ],
+            malta: [
+                { id: 'mt-1', label: 'Valid Passport (valid beyond intended stay)', note: 'At least 2 blank pages for visa sticker' },
+                { id: 'mt-2', label: 'Academic Transcripts & Degree Certificates', note: 'With updated Europass-style CV' },
+                { id: 'mt-3', label: 'English Proficiency (IELTS / PTE / MOI)', note: 'Required by Maltese higher education institution' },
+                { id: 'mt-4', label: 'Offer Letter & Tuition Fee Payment Receipt', note: 'Official acceptance from licensed Maltese institution' },
+                { id: 'mt-5', label: 'Accommodation Proof in Malta', note: 'Signed lease agreement, hostel booking, or host letter' },
+                { id: 'mt-6', label: 'Schengen Travel & Medical Insurance', note: 'Minimum €30,000 coverage across Schengen area' },
+                { id: 'mt-7', label: 'Financial Statements, Sponsorship & Cover Letter', note: 'Bank statements, tax clearance & structured cover letter' }
+            ]
+        };
+
+        let activeTab = 'korea';
+        const checkedState = { korea: new Set(), malta: new Set() };
+
+        function renderChecklist() {
+            const container = document.getElementById('checklist-items');
+            const items = checklistData[activeTab];
+            container.innerHTML = '';
+
+            items.forEach(item => {
+                const isChecked = checkedState[activeTab].has(item.id);
+                const label = document.createElement('label');
+                label.className = 'block cursor-pointer select-none';
+                label.innerHTML = `
+                    <input type="checkbox" class="doc-checkbox sr-only" ${isChecked ? 'checked' : ''} onchange="toggleDoc('${item.id}')">
+                    <div class="flex items-start gap-3.5 p-3.5 sm:p-4 rounded-xl border border-slate-200 hover:border-teal-400 transition-all">
+                        <div class="w-5 h-5 rounded-md border-2 ${isChecked ? 'bg-teal-600 border-teal-600 text-white' : 'border-slate-300 bg-white'} flex items-center justify-center shrink-0 mt-0.5 transition-colors">
+                            ${isChecked ? '<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>' : ''}
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <div class="check-text text-sm font-semibold text-navy-900 transition-colors">${item.label}</div>
+                            <div class="text-xs text-slate-500 mt-0.5">${item.note}</div>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(label);
+            });
+
+            updateProgress();
+        }
+
+        function toggleDoc(id) {
+            if (checkedState[activeTab].has(id)) {
+                checkedState[activeTab].delete(id);
+            } else {
+                checkedState[activeTab].add(id);
+            }
+            renderChecklist();
+        }
+
+        function switchChecklistTab(tab) {
+            activeTab = tab;
+            const btnKorea = document.getElementById('tab-korea');
+            const btnMalta = document.getElementById('tab-malta');
+
+            if (tab === 'korea') {
+                btnKorea.className = 'py-4 px-4 font-display font-bold text-sm sm:text-base flex items-center justify-center gap-2 border-b-2 border-navy-900 bg-white text-navy-900 transition-all';
+                btnMalta.className = 'py-4 px-4 font-display font-bold text-sm sm:text-base flex items-center justify-center gap-2 border-b-2 border-transparent text-slate-500 hover:text-navy-900 transition-all';
+            } else {
+                btnMalta.className = 'py-4 px-4 font-display font-bold text-sm sm:text-base flex items-center justify-center gap-2 border-b-2 border-amber-600 bg-white text-navy-900 transition-all';
+                btnKorea.className = 'py-4 px-4 font-display font-bold text-sm sm:text-base flex items-center justify-center gap-2 border-b-2 border-transparent text-slate-500 hover:text-navy-900 transition-all';
+            }
+            renderChecklist();
+        }
+
+        function resetCurrentChecklist() {
+            checkedState[activeTab].clear();
+            renderChecklist();
+        }
+
+        function updateProgress() {
+            const total = checklistData[activeTab].length;
+            const done = checkedState[activeTab].size;
+            const percent = Math.round((done / total) * 100);
+
+            document.getElementById('readiness-percent').textContent = percent + '%';
+            document.getElementById('readiness-bar').style.width = percent + '%';
+
+            const statusEl = document.getElementById('readiness-status');
+            if (percent === 0) {
+                statusEl.textContent = `0 of ${total} documents ready. Start checking off items above.`;
+            } else if (percent < 60) {
+                statusEl.textContent = `${done} of ${total} ready — good start! Keep collecting remaining files.`;
+            } else if (percent < 100) {
+                statusEl.textContent = `${done} of ${total} ready — almost prepared for a documentation review!`;
+            } else {
+                statusEl.textContent = `All ${total} core documents checked! Book a final audit below.`;
+            }
+        }
+
+        // Consultation Form Submission (Client-Side Confirmation)
+        document.getElementById('consultation-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('full-name').value.trim();
+            const dest = document.getElementById('destination').value;
+            const successBox = document.getElementById('form-success');
+            const successText = document.getElementById('form-success-text');
+
+            successText.textContent = `Thank you, ${name}! Your consultation request for ${dest} has been logged. Sangarsha Dhakal's desk at Univa Education Consultancy will follow up with you shortly.`;
+            successBox.classList.remove('hidden');
+            this.reset();
+            successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+
+        // Initialize checklist on load
+        renderChecklist();
+    </script>
+</body>
+</html>
